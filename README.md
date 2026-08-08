@@ -1,3 +1,7 @@
+**Lightweight, CPU-only Python library and REST API for extracting text from PDFs (native and scanned) and images.** Automatically uses the fast native-text path when available and falls back to OCR (PaddleOCR) only for scanned/photographed pages — designed to run on small VPS instances (1-2GB RAM, no GPU). Exposes both a Python library/CLI and a FastAPI wrapper for use from other services (e.g. a Go backend).
+
+---
+
 # pdf-extractor
 
 Library + API ringan untuk ekstraksi teks dari PDF (native maupun hasil scan),
